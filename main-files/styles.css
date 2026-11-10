@@ -10,3 +10,39 @@ body {
 }
 
 /* Navigation */
+.navigation-bar {
+  background-color: #1F2937;
+  height: auto;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: auto;
+  margin: auto;
+  padding: 15px;
+  color: white;
+  flex: 1 0 50%;
+}
+
+nav h2 {
+  font-size: 24px;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-width: 100;
+}
+
+.navigation-bar nav {
+  justify-content: space-between;
+}
