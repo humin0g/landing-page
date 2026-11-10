@@ -41,9 +41,23 @@ nav ul {
 nav ul li a {
   text-decoration: none;
   color: white;
-  font-width: 100;
+  font-weight: 150;
 }
 
 .navigation-bar nav {
   justify-content: space-between;
 }
+
+/* Header Content */
+header {
+  background-color: #1F2937;
+  color: white;
+  margin: 0;
+}
+
+.header-content img {
+  width: 500px;
+  height: 600px;
+  object-fit: contain;
+}
+
