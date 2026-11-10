@@ -21,11 +21,10 @@ nav {
   justify-content: center;
   height: 100%;
   width: auto;
-  margin: 0 50px 0 50px;
-  padding: 0 15px 0 15px;
+  margin: 0 100px 0 100px;
+  /* padding: 0 10px 0 10px; */
   color: white;
   /* flex: 1 0 50%; */
-
 }
 
 nav h2 {
@@ -53,11 +52,49 @@ header {
   background-color: #1F2937;
   color: white;
   margin: 0;
+  height: auto;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 100px 0 100px;
+  /* padding: 0 20px 0 20px; */
+  flex: 0 1 auto;
+}
+
+.right {
+  padding: 25px;
 }
 
 .header-content img {
   width: 500px;
   height: 600px;
   object-fit: contain;
+  margin: 0;
+  padding: 25px;
 }
 
+.header-content.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 10px;
+  width: 200px;
+  background-color: #3882F6;
+  border-radius: 10px;
+  border-style: none;
+  font-weight: bold;
+}
+
+.right p, .header-content.button {
+  font-size: 18px;
+  color: #E5E7EB;
+}
+
+.header-content h1 {
+  font-size: 48px;
+  color: #F9FAF8;
+}
