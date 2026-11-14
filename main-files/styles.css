@@ -47,5 +47,11 @@ nav ul li a {
 }
 
 /* Header Content */
+.header-content {
+  display: flex;
+  padding: 20px;
+  flex-flow: row wrap;
+}
+
 
 /* Main side content */
