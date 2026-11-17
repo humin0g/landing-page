@@ -91,3 +91,14 @@ header {
 }
 
 /* Main side content */
+main {
+  padding: 0;
+  margin: 0;
+}
+
+.main-one {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+}
