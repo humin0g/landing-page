@@ -134,3 +134,37 @@ main {
   border: 8px solid #3882F6;
   border-radius: 15px;
 }
+
+/* Container two */
+.container.two {
+  background-color: #E5E7EB;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.qouted-text {
+  width: 800px;
+  padding: 100px;
+}
+
+.qouted-text h1 {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 300;
+  font-style: italic;
+} 
+
+.qouted-text p {
+  text-align: end;
+}
+
+
+/* Footer */
+footer {
+  background-color: #1F2937;
+  text-align: center;
+  color: #F9FAF8;
+  font-weight: 300;
+}
