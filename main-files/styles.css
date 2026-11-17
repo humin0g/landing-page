@@ -96,22 +96,41 @@ main {
   margin: 0;
 }
 
-.main-one h1 {
+/* Container one */
+.container.one {
   text-align: center;
-  font-weight: bold;
+  padding: 40px;
 }
 
-.container-box {
+.container-one h2 {
+  margin-bottom: 48px;
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 900;
+}
+
+.card-wrapper {
   display: flex;
-  justify-content: space-between;
-  align-content: center;
-  flex-flow: row nowrap;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+  padding: 40px;
+}
 
+.card p {
+  display: flex;
+  flex-wrap: wrap;
+}
 
-.box {
-  width: 16px;
-  height: 16px;
-  border: 15px solid #3882F6;
+.image-box {
+  width: 160px;
+  height: 160px;
+  border: 8px solid #3882F6;
+  border-radius: 15px;
 }
