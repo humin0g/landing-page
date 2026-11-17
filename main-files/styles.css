@@ -96,9 +96,22 @@ main {
   margin: 0;
 }
 
-.main-one {
+.main-one h1 {
+  text-align: center;
+  font-weight: bold;
+}
+
+.container-box {
   display: flex;
-  flex-flow: column nowrap;
-  justify-content: center;
-  align-items: center;
+  justify-content: space-between;
+  align-content: center;
+  flex-flow: row nowrap;
+}
+
+
+
+.box {
+  width: 16px;
+  height: 16px;
+  border: 15px solid #3882F6;
 }
