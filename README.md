@@ -1,5 +1,5 @@
 # landing-page
 The Odin Project Assignment.
-Not everything is the same as the Assignment.
+Expect many lines of code, I may return again to reduce the lines.
 Credits:
 - Place holder image by shutterstock 
